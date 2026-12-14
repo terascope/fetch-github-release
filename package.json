@@ -42,18 +42,18 @@
     "url": "https://github.com/terascope/fetch-github-release/issues"
   },
   "dependencies": {
-    "@terascope/core-utils": "^2.26.2",
-    "got": "16.2.0",
+    "@terascope/core-utils": "^2.28.0",
+    "got": "16.3.2",
     "multi-progress": "^4.0.0",
     "progress": "^2.0.3",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@jest/globals": "^30.5.2",
-    "@terascope/eslint-config": "^1.4.3",
+    "@terascope/eslint-config": "^1.6.0",
     "@types/jest": "^30.0.0",
     "@types/multi-progress": "^2.0.6",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/stream-buffers": "^3.0.8",
     "@types/tmp": "^0.2.6",
     "@types/yargs": "^17.0.35",
@@ -62,7 +62,7 @@
     "jest-extended": "^7.0.0",
     "nock": "^15.0.7",
     "node-notifier": "^12.1.0",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "stream-buffers": "^3.0.3",
     "tmp": "0.2.7",
     "ts-jest": "^29.4.15",
